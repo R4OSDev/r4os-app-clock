@@ -15,4 +15,4 @@ IMPORT=R4DRAW:Query2:2
 META=desktop.launch=hosted
 IMPORT=R4STD:Query2:2
 IMPORT=R4STD:TIME_V1:1
-ZIG_MODULE=r4std:Dependencies/r4std.zig
+ZIG_MODULE=r4std:../../Libraries/R4STD/Bindings/Zig/r4std.zig
